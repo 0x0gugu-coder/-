@@ -1,0 +1,6 @@
+{
+  "name": "Nail Designer",
+  "description": "AI-powered premium nail art design platform featuring custom 10-tip generation, personal color curation, nail health status analyzer, and a comparison comparison locker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
